@@ -27,7 +27,7 @@ I build open-source tools for orchestrating AI coding agents across models and s
 
 ### Follow & Connect
 
-- **Newsletter (architecture teardowns & new tool drops):** [Subscribe on Substack](https://alieyar.substack.com)
+- **Newsletter (architecture teardowns & new tool drops):** [Subscribe on Substack](https://alizoops.substack.com)
 - **All tools, apps & Chrome extensions:** [zoops.dev](https://zoops.dev)
 - Follow [@aattaran](https://github.com/aattaran) on GitHub to catch new open-source releases.
 - Vote on the next CLI runner in [subagents-mcp Discussions](https://github.com/aattaran/subagents-mcp/discussions/1).
